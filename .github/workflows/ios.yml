@@ -1,0 +1,52 @@
+name: Build Moodroll
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          xc=$(ls -d /Applications/Xcode_26.*.app | sort -V | tail -1)
+          sudo xcode-select -s "$xc"
+          xcodebuild -version
+      - name: Checks, self-test and renders
+        run: |
+          mkdir -p build/ci
+          set -o pipefail
+          Tools/check.sh build/check 2>&1 | tee build/ci/check.log
+      - name: Build for iPhone (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild -project Moodroll.xcodeproj -scheme Moodroll -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build/ci/build-ios.log
+          test -d build/DerivedData/Build/Products/Release-iphoneos/Moodroll.app
+      - name: Build for the iOS Simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project Moodroll.xcodeproj -scheme Moodroll -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build/ci/build-sim.log
+      - name: Publish results to the ci-results branch
+        if: always() && github.event_name != 'pull_request'
+        env:
+          OUTCOME: ${{ job.status }}
+        run: |
+          mkdir -p /tmp/results/logs /tmp/results/renders
+          echo "$OUTCOME $GITHUB_SHA $(date -u +%FT%TZ) run $GITHUB_RUN_ID" > /tmp/results/STATUS.txt
+          cp build/ci/*.log /tmp/results/logs/ 2>/dev/null || true
+          for f in build/ci/*.log; do [ -f "$f" ] && tail -60 "$f" > "/tmp/results/logs/$(basename "$f" .log)-tail.txt"; done
+          cp build/check/*.png /tmp/results/renders/ 2>/dev/null || true
+          cd /tmp/results
+          git init -q -b ci-results
+          git config user.name "ci"; git config user.email "ci@users.noreply.github.com"
+          git add -A && git commit -qm "CI results for $GITHUB_SHA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-results
