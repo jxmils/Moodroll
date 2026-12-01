@@ -42,7 +42,7 @@ protocol PhotoSource: Sendable {
     /// Photos to consider, newest first. Screenshots are left out.
     func photos(in range: ScanRange, limit: Int) async -> [PhotoRef]
     func image(id: String, maxSide: Int) async -> CGImage?
-    /// Saves pictures to the library and returns their new ids (for opening them in Instagram).
+    /// Saves copies to the library, dated now and in a "Moodroll" album, and returns their new ids.
     func save(_ images: [CGImage]) async throws -> [String]
 }
 
@@ -117,17 +117,36 @@ struct LibraryPhotoSource: PhotoSource {
         }
     }
 
+    static let albumTitle = "Moodroll"
+
     func save(_ images: [CGImage]) async throws -> [String] {
+        let album = Self.existingAlbum()
         var ids: [String] = []
+        let now = Date()
         try await PHPhotoLibrary.shared().performChanges {
-            for image in images {
+            var placeholders: [PHObjectPlaceholder] = []
+            for (i, image) in images.enumerated() {
                 guard let data = ImageFile.jpeg(image, quality: 0.94) else { continue }
                 let request = PHAssetCreationRequest.forAsset()
                 request.addResource(with: .photo, data: data, options: nil)
-                if let id = request.placeholderForCreatedAsset?.localIdentifier { ids.append(id) }
+                // Dated now, a second apart in post order, so they sit together at the top of the camera roll.
+                request.creationDate = now.addingTimeInterval(Double(i - images.count))
+                if let placeholder = request.placeholderForCreatedAsset {
+                    placeholders.append(placeholder)
+                    ids.append(placeholder.localIdentifier)
+                }
             }
+            let albumRequest = album.flatMap { PHAssetCollectionChangeRequest(for: $0) }
+                ?? PHAssetCollectionChangeRequest.creationRequestForAssetCollection(withTitle: Self.albumTitle)
+            albumRequest.addAssets(placeholders as NSArray)
         }
         return ids
+    }
+
+    private static func existingAlbum() -> PHAssetCollection? {
+        let options = PHFetchOptions()
+        options.predicate = NSPredicate(format: "title == %@", albumTitle)
+        return PHAssetCollection.fetchAssetCollections(with: .album, subtype: .albumRegular, options: options).firstObject
     }
 }
 

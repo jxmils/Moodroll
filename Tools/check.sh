@@ -44,9 +44,8 @@ ok = True
 target = re.search(r"(\w{24}) /\* Moodroll \*/ = \{\s*isa = PBXNativeTarget", pbx)
 if not target or target.group(1) not in scheme:
     print("scheme does not point at the Moodroll target"); ok = False
-for key in ["NSPhotoLibraryUsageDescription", "NSPhotoLibraryAddUsageDescription", "LSApplicationQueriesSchemes", "UILaunchScreen"]:
+for key in ["NSPhotoLibraryUsageDescription", "NSPhotoLibraryAddUsageDescription", "UILaunchScreen"]:
     if key not in info: print(f"Info.plist is missing {key}"); ok = False
-if "instagram" not in info.get("LSApplicationQueriesSchemes", []): print("instagram scheme not declared"); ok = False
 for setting in ["IPHONEOS_DEPLOYMENT_TARGET = 18.0", "SDKROOT = iphoneos", 'PRODUCT_BUNDLE_IDENTIFIER = "$(MOODROLL_ID_PREFIX).Moodroll"', "INFOPLIST_FILE = Moodroll/Info.plist"]:
     if setting not in pbx: print(f"project is missing {setting}"); ok = False
 mains = [f for f in __import__("glob").glob("Moodroll/**/*.swift", recursive=True) if re.search(r"^@main", open(f).read(), re.M)]

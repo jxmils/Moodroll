@@ -106,8 +106,13 @@ struct Screens {
             ("2-boards", AnyView(screen(BoardsContent(width: width, open: { _ in }, newBoard: {}), model: model))),
             ("3-board", AnyView(screen(BoardContent(board: board, width: width, add: {}, remove: { _ in }), model: model))),
             ("4-matches", AnyView(screen(MatchesContent(boardID: summer, width: width, openSettings: {}, showDetail: { _ in }), model: model))),
-            ("5-post", AnyView(screen(PostContent(boardID: summer, width: width, cover: cover, working: false, share: {}, openInstagram: {}, save: {}), model: model))),
+            ("5-post", AnyView(screen(PostContent(boardID: summer, width: width, cover: cover, save: {}, decline: {}), model: model))),
             ("6-why", AnyView(screen(MatchDetail(match: model.matches[0]).padding(.horizontal, -Theme.margin), model: model))),
+            ("8-save", AnyView(screen(VStack(alignment: .leading, spacing: 20) {
+                PickGrid(width: width)
+                GridPreview(boardID: summer, width: width, cover: cover)
+                SaveQuestion(save: {}, decline: {})
+            }, model: model))),
             ("7-add", AnyView(screen(VStack(alignment: .leading, spacing: 16) {
                 Text("Add pictures").font(.screenTitle).foregroundStyle(Theme.ink)
                 LinkHelp()

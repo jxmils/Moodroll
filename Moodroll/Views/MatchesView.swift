@@ -23,7 +23,7 @@ struct MatchesView: View {
         .safeAreaInset(edge: .bottom) {
             if !model.picks.isEmpty {
                 Button { path.append(.post(boardID)) } label: {
-                    Text(model.picks.count == 1 ? "Preview post with 1 photo" : "Preview post with \(model.picks.count) photos")
+                    Text(model.picks.count == 1 ? "Review 1 pick" : "Review \(model.picks.count) picks")
                 }
                 .buttonStyle(PrimaryButtonStyle())
                 .padding(.horizontal, Theme.margin).padding(.top, 12).padding(.bottom, 8)

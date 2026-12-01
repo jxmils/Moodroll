@@ -50,8 +50,10 @@ final class AppModel {
     private(set) var access: PhotoAccess
 
     // MARK: Posting
-    /// Picked photos in post order.
-    var picks: [String] = []
+    /// Picked photos in post order. Changing them asks the save question again.
+    var picks: [String] = [] { didSet { if picks != oldValue, saveState != .saving { saveState = .asking } } }
+    enum SaveState: Equatable { case asking, saving, saved(Int), declined }
+    var saveState: SaveState = .asking
     var lookStrength: Double = 0
     static let maxPicks = 20
 
@@ -254,7 +256,7 @@ final class AppModel {
     func togglePick(_ id: String) {
         if let i = picks.firstIndex(of: id) { picks.remove(at: i) }
         else if picks.count < Self.maxPicks { picks.append(id) }
-        else { message = "Instagram posts hold up to \(Self.maxPicks) photos." }
+        else { message = "You can pick up to \(Self.maxPicks) photos, as many as an Instagram post holds." }
     }
 
     func useSuggested() { picks = suggested.map(\.id) }
@@ -279,52 +281,21 @@ final class AppModel {
         return out
     }
 
-    /// JPEG files of the post, ready for the share sheet.
-    func postFiles() async -> [URL] {
-        let images = await preparePost()
-        let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Moodroll-post", isDirectory: true)
-        try? FileManager.default.removeItem(at: folder)
-        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        return images.enumerated().compactMap { i, image in
-            let url = folder.appendingPathComponent(String(format: "Moodroll-%02d.jpg", i + 1))
-            guard let data = ImageFile.jpeg(image, quality: 0.94), (try? data.write(to: url)) != nil else { return nil }
-            return url
-        }
-    }
-
-    /// Instagram's own entry point for a photo already in the library.
-    static func instagramURL(for localIdentifier: String) -> URL? {
-        var components = URLComponents()
-        components.scheme = "instagram"
-        components.host = "library"
-        components.queryItems = [URLQueryItem(name: "LocalIdentifier", value: localIdentifier)]
-        return components.url
-    }
-
-    /// Opens Instagram on the first pick. Graded copies are saved to Photos first, since Instagram reads from the library.
-    func openInInstagram() async -> URL? {
-        guard let first = picks.first else { return nil }
-        if lookStrength > 0 {
-            let images = await preparePost()
-            do {
-                let ids = try await photos.save(images)
-                message = images.count == 1 ? "Saved the edited photo to Photos." : "Saved \(images.count) edited photos to Photos."
-                return ids.first.flatMap(Self.instagramURL(for:))
-            } catch {
-                message = "Couldn't save to Photos. Allow Moodroll to add photos in Settings."
-                return nil
-            }
-        }
-        return Self.instagramURL(for: first)
-    }
-
-    func saveToPhotos() async {
+    /// Saves fresh copies of the picks (graded when `lookStrength` > 0) to Photos, dated now and gathered in a
+    /// "Moodroll" album, so they sit at the top of the camera roll when it's time to post.
+    @discardableResult
+    func saveCopies() async -> Int {
+        guard !picks.isEmpty else { return 0 }
+        saveState = .saving
         let images = await preparePost()
         do {
-            _ = try await photos.save(images)
-            message = images.count == 1 ? "Saved to Photos." : "Saved \(images.count) photos to Photos."
+            let ids = try await photos.save(images)
+            saveState = .saved(ids.count)
+            return ids.count
         } catch {
+            saveState = .asking
             message = "Couldn't save to Photos. Allow Moodroll to add photos in Settings."
+            return 0
         }
     }
 }

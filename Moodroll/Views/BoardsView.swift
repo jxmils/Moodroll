@@ -72,7 +72,7 @@ struct EmptyHome: View {
         VStack(alignment: .leading, spacing: 18) {
             step(1, "Collect the look", "Paste a Pinterest board or pin, or add screenshots of posts you love.")
             step(2, "Find your matches", "Moodroll reads the colours, light and subjects, then ranks your own photos by how well they fit.")
-            step(3, "Post", "Pick your favourites, preview them on a grid, nudge the colours to match, and share to Instagram.")
+            step(3, "Pick and post", "Choose your favourites, preview them on a grid, nudge the colours to match, and save fresh copies so they're easy to find when you post.")
             Button("Start a board", action: newBoard).buttonStyle(PrimaryButtonStyle()).padding(.top, 6)
             Text("Everything is analysed on your phone. Your photos are never uploaded.")
                 .font(.caption).foregroundStyle(Theme.inkFaint).fixedSize(horizontal: false, vertical: true)

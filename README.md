@@ -6,8 +6,9 @@ Find the photos in your camera roll that fit your feed.
    any web page, or add screenshots from Photos.
 2. **Find your matches.** Moodroll reads the board's colours, light and subjects, then ranks your own photos
    by how well they fit. It suggests a post of the best few, skipping bursts and retakes.
-3. **Post.** Pick and order up to 20 photos, preview them on a 3:4 profile grid, optionally nudge their colours
-   toward the board, and share to Instagram (share sheet, or straight into Instagram's new-post screen).
+3. **Pick.** Pick and order up to 20 photos, preview them on a 3:4 profile grid and optionally nudge their colours
+   toward the board. At the end Moodroll asks whether to save fresh copies to Photos: they are dated now and put in
+   a "Moodroll" album, so they sit at the top of the camera roll (and Instagram's picker) when it's time to post.
 
 Everything runs on the phone. Photos are never uploaded; links are read from public pages only.
 
@@ -37,7 +38,7 @@ Core Image. It never repaints content, and the original photos are not changed.
 Open `Moodroll.xcodeproj`, pick your team, run on an iPhone with iOS 18 or later. The bundle id prefix is the
 `MOODROLL_ID_PREFIX` build setting (default `com.jasonmiller`).
 
-- `Tools/check.sh`: type-checks the app against the iOS SDK, lints the project, runs the self-test (83 checks:
+- `Tools/check.sh`: type-checks the app against the iOS SDK, lints the project, runs the self-test (85 checks:
   colour maths, link parsing, ranking, de-duplication, grading, storage, the whole app flow on a sample library)
   and renders the screens to `build/check/*.png`. Works with only the Command Line Tools.
 - `Tools/live-import.sh`: imports from real Pinterest, Are.na and web links.
@@ -45,5 +46,4 @@ Open `Moodroll.xcodeproj`, pick your team, run on an iPhone with iOS 18 or later
 - CI (`.github/workflows/ios.yml`) runs the checks and builds for iPhone and the Simulator with Xcode 26, then
   publishes logs and renders to the `ci-results` branch.
 
-Not verified without a phone: PhotoKit scanning speed on a large library, the Instagram hand-off, and the
-system share sheet.
+Not verified without a phone: PhotoKit scanning speed on a large library, and saving copies into the album.

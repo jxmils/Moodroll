@@ -266,20 +266,25 @@ struct SelfTest {
         model.togglePick(model.picks[0])
         check(model.picks.count == model.suggested.count - 1, "tapping a pick removes it")
         for m in model.matches { model.togglePick(m.id) }
-        check(model.picks.count == AppModel.maxPicks && model.message != nil, "picks stop at Instagram's limit with a message")
+        check(model.picks.count == AppModel.maxPicks && model.message != nil, "picks stop at 20 with a message")
         model.picks = Array(model.picks.prefix(3))
         model.movePick(from: IndexSet(integer: 2), to: 0)
         check(model.picks.count == 3, "reordering keeps the picks")
 
+        // The ending: one question, save fresh copies or not.
+        check(model.saveState == .asking, "the save question is asked")
+        model.saveState = .declined
+        check(library.saved.isEmpty, "declining saves nothing")
         model.lookStrength = 0.6
-        let files = await model.postFiles()
-        check(files.count == 3 && files.allSatisfy { (try? Data(contentsOf: $0).count) ?? 0 > 10_000 }, "post files written as JPEGs")
-        let url = await model.openInInstagram()
-        check(library.saved.count == 3 && url?.absoluteString == "instagram://library?LocalIdentifier=saved-0",
-              "edited copies saved before opening Instagram", "\(String(describing: url)) saved \(library.saved.count)")
+        let saved = await model.saveCopies()
+        check(saved == 3 && library.saved.count == 3 && model.saveState == .saved(3), "yes saves three copies", "\(model.saveState)")
+        if let copy = library.saved.first, let originalImage = await library.image(id: model.picks[0], maxSide: 2160) {
+            let a = ImageAnalyzer.tone(of: ImageAnalyzer.labPixels(of: copy)), b = ImageAnalyzer.tone(of: ImageAnalyzer.labPixels(of: originalImage))
+            check(a != b, "saved copies carry the matched look")
+        }
+        model.picks.removeLast()
+        check(model.saveState == .asking, "changing the picks asks again")
         model.lookStrength = 0
-        let original = await model.openInInstagram()
-        check(original?.absoluteString == "instagram://library?LocalIdentifier=\(model.picks[0])", "unedited post opens the original")
 
         // Second scan is served from the cache.
         let started = Date()

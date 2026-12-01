@@ -1,14 +1,11 @@
 import SwiftUI
 import UIKit
 
-/// The picked photos as a post: order, a gentle colour match to the board, a grid preview and sharing.
+/// The end of the flow: the picked photos, an optional colour match to the board, a grid preview,
+/// and one question — save fresh copies to Photos so they're easy to find when posting?
 struct PostView: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.openURL) private var openURL
     var boardID: UUID
-    @State private var shareFiles: [URL] = []
-    @State private var sharing = false
-    @State private var working = false
     @State private var cover: UIImage?
     @State private var gradedCover: UIImage?
 
@@ -17,14 +14,14 @@ struct PostView: View {
             ScrollView {
                 PostContent(boardID: boardID, width: geo.size.width - Theme.margin * 2,
                             cover: gradedCover ?? cover ?? model.picks.first.flatMap { model.cachedImage($0) },
-                            working: working, share: share, openInstagram: openInstagram, save: save)
+                            save: { Task { await model.saveCopies() } },
+                            decline: { model.saveState = .declined })
                     .padding(.horizontal, Theme.margin)
                     .padding(.bottom, 40)
             }
         }
         .background(Theme.background)
         .navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $sharing) { ShareSheet(items: shareFiles).ignoresSafeArea() }
         .task(id: model.picks.first) { await loadCover() }
         .task(id: model.lookStrength) {
             // Wait for the slider to settle before grading the preview.
@@ -46,34 +43,6 @@ struct PostView: View {
         let graded = await Task.detached(priority: .userInitiated) { LookTransfer.match(base, to: profile, strength: strength) }.value
         gradedCover = graded.map { UIImage(cgImage: $0) }
     }
-
-    private func share() {
-        working = true
-        Task {
-            shareFiles = await model.postFiles()
-            working = false
-            if !shareFiles.isEmpty { sharing = true }
-        }
-    }
-
-    private func openInstagram() {
-        working = true
-        Task {
-            let url = await model.openInInstagram()
-            working = false
-            guard let url else { return }
-            if UIApplication.shared.canOpenURL(url) {
-                openURL(url)
-            } else {
-                model.message = "Instagram isn't installed. Use Share instead."
-            }
-        }
-    }
-
-    private func save() {
-        working = true
-        Task { await model.saveToPhotos(); working = false }
-    }
 }
 
 struct PostContent: View {
@@ -81,29 +50,25 @@ struct PostContent: View {
     var boardID: UUID
     var width: CGFloat
     var cover: UIImage?
-    var working: Bool
-    var share: () -> Void
-    var openInstagram: () -> Void
     var save: () -> Void
+    var decline: () -> Void
 
     var body: some View {
         @Bindable var model = model
         VStack(alignment: .leading, spacing: 20) {
-            Text("Your post").font(.screenTitle).foregroundStyle(Theme.ink).padding(.top, 4)
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Your picks").font(.screenTitle).foregroundStyle(Theme.ink)
+                Text(model.picks.count == 1 ? "1 photo" : "\(model.picks.count) photos")
+                    .font(.system(size: 15)).foregroundStyle(Theme.inkSoft)
+            }
+            .padding(.top, 4)
 
-            // Feed posts show at 4:5; the first photo sets the crop for the whole carousel.
+            // Feed posts show at 4:5; the first photo sets the crop for a carousel.
             FillImage(image: cover)
                 .frame(width: width, height: width * 5 / 4)
                 .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-                .overlay(alignment: .topTrailing) {
-                    if model.picks.count > 1 {
-                        Text("1/\(model.picks.count)").font(.system(size: 12, weight: .semibold).monospacedDigit())
-                            .foregroundStyle(.white).padding(.horizontal, 8).padding(.vertical, 4)
-                            .background(Color.black.opacity(0.55), in: Capsule()).padding(10)
-                    }
-                }
 
-            PickStrip(width: width)
+            PickGrid(width: width)
 
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
@@ -120,62 +85,92 @@ struct PostContent: View {
 
             GridPreview(boardID: boardID, width: width, cover: cover)
 
-            VStack(spacing: 10) {
-                Button(action: share) {
-                    HStack(spacing: 8) {
-                        if working { ProgressView().tint(Theme.onAccent) }
-                        Text("Share to Instagram")
-                    }
-                }
-                .buttonStyle(PrimaryButtonStyle())
-                .disabled(working || model.picks.isEmpty)
-                HStack(spacing: 10) {
-                    Button("Open Instagram", action: openInstagram).buttonStyle(QuietButtonStyle())
-                    Button("Save to Photos", action: save).buttonStyle(QuietButtonStyle())
-                }
-                .disabled(working || model.picks.isEmpty)
-                Text("Share opens the share sheet: choose Instagram, then Feed for a carousel or Stories. Open Instagram starts a new post with the first photo.")
-                    .font(.caption).foregroundStyle(Theme.inkFaint).fixedSize(horizontal: false, vertical: true)
-            }
+            SaveQuestion(save: save, decline: decline)
         }
     }
 }
 
-/// The picks in post order. Tap one to make it the first photo; tap the x to drop it.
-struct PickStrip: View {
+/// The last step: save fresh copies (dated now, in a Moodroll album) or leave the originals where they are.
+struct SaveQuestion: View {
+    @Environment(AppModel.self) private var model
+    var save: () -> Void
+    var decline: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            switch model.saveState {
+            case .asking, .saving:
+                Text("Save fresh copies to Photos?").font(.cardTitle).foregroundStyle(Theme.ink)
+                Text("The copies go to the top of your camera roll and into a Moodroll album, so they're easy to find when you post\(model.lookStrength > 0 ? ", with the matched look" : ""). Your originals stay as they are.")
+                    .font(.system(size: 14)).foregroundStyle(Theme.inkSoft).fixedSize(horizontal: false, vertical: true)
+                HStack(spacing: 10) {
+                    Button(action: save) {
+                        HStack(spacing: 8) {
+                            if model.saveState == .saving { ProgressView().tint(Theme.onAccent) }
+                            Text("Yes, save copies")
+                        }
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                    Button("No thanks", action: decline).buttonStyle(QuietButtonStyle())
+                }
+                .disabled(model.saveState == .saving || model.picks.isEmpty)
+            case .saved(let count):
+                Label(count == 1 ? "Saved 1 copy" : "Saved \(count) copies", systemImage: "checkmark.circle.fill")
+                    .font(.cardTitle).foregroundStyle(Theme.accent)
+                Text("Find them at the top of your camera roll or in the Moodroll album.")
+                    .font(.system(size: 14)).foregroundStyle(Theme.inkSoft).fixedSize(horizontal: false, vertical: true)
+            case .declined:
+                Text("No copies saved").font(.cardTitle).foregroundStyle(Theme.ink)
+                Text("Your picks are in your camera roll where they were taken. Changed your mind?")
+                    .font(.system(size: 14)).foregroundStyle(Theme.inkSoft).fixedSize(horizontal: false, vertical: true)
+                Button("Save copies after all", action: save).buttonStyle(QuietButtonStyle())
+            }
+        }
+        .padding(16)
+        .background(Theme.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(Theme.hairline))
+    }
+}
+
+/// Every pick in post order, three to a row. Tap one to put it first; tap the x to drop it.
+struct PickGrid: View {
     @Environment(AppModel.self) private var model
     var width: CGFloat
 
     var body: some View {
-        let side: CGFloat = 54
+        let side = (width - Theme.gutter * 2) / 3
+        let picks = model.picks
         VStack(alignment: .leading, spacing: 8) {
-            SectionLabel("Order", trailing: "Tap a photo to put it first")
-            ViewThatFits(in: .horizontal) {
-                row(side: side)
-                ScrollView(.horizontal, showsIndicators: false) { row(side: side) }
+            SectionLabel("Order", trailing: picks.count > 1 ? "Tap a photo to put it first" : nil)
+            VStack(spacing: Theme.gutter) {
+                ForEach(Array(stride(from: 0, to: picks.count, by: 3)), id: \.self) { row in
+                    HStack(spacing: Theme.gutter) {
+                        ForEach(row..<min(row + 3, picks.count), id: \.self) { i in cell(picks[i], index: i, side: side) }
+                        Spacer(minLength: 0)
+                    }
+                }
             }
         }
     }
 
-    private func row(side: CGFloat) -> some View {
-        HStack(spacing: Theme.gutter) {
-            ForEach(Array(model.picks.enumerated()), id: \.element) { i, id in
-                PhotoThumb(id: id)
-                    .frame(width: side, height: side * 5 / 4)
-                    .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
-                    .overlay {
-                        if i == 0 { RoundedRectangle(cornerRadius: 8, style: .continuous).strokeBorder(Theme.accent, lineWidth: 2) }
-                    }
-                    .overlay(alignment: .topTrailing) {
-                        Button { model.togglePick(id) } label: {
-                            Image(systemName: "xmark.circle.fill").font(.system(size: 16))
-                                .symbolRenderingMode(.palette).foregroundStyle(.white, Color.black.opacity(0.6))
-                        }
-                        .padding(3)
-                    }
-                    .onTapGesture { if i > 0 { model.movePick(from: IndexSet(integer: i), to: 0) } }
+    private func cell(_ id: String, index i: Int, side: CGFloat) -> some View {
+        PhotoThumb(id: id)
+            .frame(width: side, height: side * 5 / 4)
+            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .overlay {
+                if i == 0 { RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Theme.accent, lineWidth: 2) }
             }
-        }
+            .overlay(alignment: .topLeading) { PickMark(number: i + 1).padding(6) }
+            .overlay(alignment: .topTrailing) {
+                Button { model.togglePick(id) } label: {
+                    Image(systemName: "xmark.circle.fill").font(.system(size: 18))
+                        .symbolRenderingMode(.palette).foregroundStyle(.white, Color.black.opacity(0.6))
+                }
+                .padding(4)
+                .accessibilityLabel("Remove photo \(i + 1)")
+            }
+            .contentShape(Rectangle())
+            .onTapGesture { if i > 0 { model.movePick(from: IndexSet(integer: i), to: 0) } }
     }
 }
 
@@ -214,14 +209,4 @@ struct GridPreview: View {
         }
         .frame(width: side, height: side * 4 / 3).clipped()
     }
-}
-
-struct ShareSheet: UIViewControllerRepresentable {
-    var items: [Any]
-
-    func makeUIViewController(context: Context) -> UIActivityViewController {
-        UIActivityViewController(activityItems: items, applicationActivities: nil)
-    }
-
-    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
 }
