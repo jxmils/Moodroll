@@ -1,0 +1,797 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project Moodroll.xcodeproj -scheme Moodroll -configuration Debug -destination "generic/platform=iOS Simulator" -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Moodroll' in project 'Moodroll' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: d3ebae3dd52992e453d210e2b9b01187
+Build description path: /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/XCBuildData/d3ebae3dd52992e453d210e2b9b01187.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+    cd /Users/runner/work/Moodroll/Moodroll/Moodroll.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/Moodroll/Moodroll/Moodroll.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll-6b6ecb3175922c19e2e65eac2d4204d3-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/Moodroll/Moodroll/Moodroll.xcodeproj
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll-6b6ecb3175922c19e2e65eac2d4204d3-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/Moodroll/Moodroll/Moodroll.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_const_extract_protocols.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftConstValuesFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.LinkFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-OutputFileMap.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_const_extract_protocols.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftConstValuesFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.LinkFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-OutputFileMap.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyStaticMetadataFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyMetadataFileList (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-non-framework-target-headers.hmap (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-x86_64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-arm64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-x86_64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-arm64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    write-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /bin/mkdir -p /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Moodroll.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_dependency_info.dat -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Moodroll.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_dependency_info.dat -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/__preview.dylib
+
+MkDir /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/unthinned (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /bin/mkdir -p /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /bin/mkdir -p /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets --compile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator --bundle-identifier com.jasonmiller.Moodroll --generate-swift-asset-symbols /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CreateUniversalBinary /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/__preview.dylib normal arm64\ x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/__preview.dylib
+
+CompileAssetCatalogVariant thinned /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets --compile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned/Assets.car
+
+
+LinkAssetCatalog /Users/runner/work/Moodroll/Moodroll/Moodroll/Assets.xcassets (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-linkAssetCatalog --thinned /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app --plist-output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/AppIcon60x60@2x.png (in target 'Moodroll' from project 'Moodroll')
+note: Emplaced /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/AppIcon76x76@2x~ipad.png (in target 'Moodroll' from project 'Moodroll')
+note: Emplaced /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Assets.car (in target 'Moodroll' from project 'Moodroll')
+
+ProcessInfoPlistFile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Info.plist /Users/runner/work/Moodroll/Moodroll/Moodroll/Info.plist (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-infoPlistUtility /Users/runner/work/Moodroll/Moodroll/Moodroll/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/assetcatalog_generated_info.plist -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Info.plist
+
+SwiftDriver Moodroll normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Moodroll normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdarg-9EEUXP9SI9ON44S0VABCKACD9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdbool-594AGAPJQOB2FT034L700404U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_AvailabilityInternal-54KJ6BAOA78JN70CNLZ8V8SEE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-1N185JZE9AFMNFFJDE1SEG5TM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ptrauth-F23NWVPXB9WQ1FLP3L3XGI0HM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stddef-D4A4LKVXHN0XBN7P5V7RDJMD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ptrcheck-23C862AGU1M5BJOVVXAJA5EEX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-CNGAIHOMNZ3RMHH2PV695LLFI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftShims-E05ZQESLPFDLNTZ3TERR47S33.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_float-7USIQI8H19NHOIT33LXJH0HQN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftShims-ACS12UB1B0V743QHG5PMC64E8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdbool-3KL4E5AFHD0I8WYNV2RQHG8ES.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation1-5IQFMD0Q6P2Y1KW7UW1WL6U8E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ptrcheck-DTE56F3WT6ITGNOYW1ZYP0MD2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stddef-E6DZGE3IHA6D0O5BN3MJWBP4O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_float-BFBRKROSOA9N5D4F1LKDEET28.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-E54U6MSJPFL0MH8QNJVD6L1IZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ExtensionFoundation-N82N8BA9YASUDYMTAKRC2GRY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_limits-1QMTIZNBICJTQ9LU0DTQPG1OT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-31RH1289D1Q90WJ4BN3GOIP9X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ptrauth-9VF6Z4H88RZLN3EGFBXKLL4NV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdarg-DCAEP8HUL2H2E1AW0QRJBQOW4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation2-8K7HF19UL673C5UMHEMHWO6WP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_AvailabilityInternal-AQWEL5HYLU432G31R6GJEJI1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation1-5E91DUOXKUGWFMUY9J256IUNT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_tgmath-DYLUCAGZB8DEOFHCCG23LAJON.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdint-8MF4SC554VBXNKDD14BIW0CWA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/sys_types-5CO1S10BGJ6HRLF6KL8M7BLT5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-5D6UO9XJZTFDTE14H8C72WOZC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation3-DQ25B8I2AB1AYNW555SMRSCJI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation2-2SF2XR557CN1M2752HUYKQ6ZI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_limits-DE73L32BCE7AH33CS9BJ3DSPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ExtensionFoundation-3XU513H48ZN2XCO441V0SPCI1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-CHJ3T0DB2C8KG47CK7RB9WHGJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_inttypes-8TN8K0Q5YVXYTEEJVT9QP04AG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_tgmath-C81PRXW5ATQRI8R5LI1PFTVRC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdint-849N6VYIXATIFDGXIZ9C7999V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Darwin-52ICQ4SOIHV7IZ75K2HTFIJBI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/sys_types-CT3F2U9XGQN8A5SDQCZRLKDXP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_DarwinFoundation3-2W95SJ1LDX6UJAHKV7XTN7OIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-B9DXARIY4XYZW4FGQLCDSIO72.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_inttypes-EEELJHMSPOQ9OOW9J7LNFQDS1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/simd-EK5SRG6MTJ2VRZZC8AHMWUXUX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/MachO-21VBU85P6CSLAO6IH6KSGK91M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Darwin-8IBCQFSB5BZUA3OQAWPNZRZU8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ObjectiveC-VOU7CEKHIZJBYKF82DUH0BNL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-ENGSCY5EEE256257O00WGNEDY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os_object-DSDRKZ8BWOYJ6FRMXA32OK5QP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/simd-9AJMEL3GQNNLDLU6MX9DYX164.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os_workgroup-DFU9SCOJ0ZOC369NHY75V63H8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ObjectiveC-3JTD44TZ4CC7QM92MRNRBM432.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Dispatch-2VPFXFRXT9V5RRPKGD4VV2QEQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Spatial-518SUJ4JJ7Z5QLOFH7D4Q6DFZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os_object-AQRYKW2ZB9DWULQ95XEY314CV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/dnssd-6MX6WGB1USIKBN798W592EV57.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os_workgroup-5PNIK7MRQH6R94C489458APWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/MachO-BV4FWT4WN7C1D3ADI72V7B3ZR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Dispatch-8ILBOA4XPJI10GQPAIL9FYVAW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreFoundation-3OGAYC1RRCMS8PYTGPYNUK2WB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/XPC-2HQVD9X4TY9DWVJXWTXM1VFE3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreFoundation-A36UOT5Q64H089UZ3B5MOTLFL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Spatial-CFEE2YGH0S41S4FFBKXSTZAKU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os-5OF84YI0I5TIRDWOTRJ4A15BJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Security-5AOD6J517ISI1IW9ZLZF5KGCF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreAudioTypes-COWKY7H9QZDISZSBWQ5S35NNW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CFNetwork-9SPLIKJZHIWT9RVUYLONXBGX7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreAudio-PTCF4GWO6JQQKRJ9R8YXMJ1Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreGraphics-ECONW0A6U09SEUMGGM6H9R67A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreGraphics-AIWK14818TQSB8XJGS3X66B7K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CFNetwork-BOLJX522S4USZE2QMO9TWQEPN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/XPC-ETRNBLPU7OE7HKDE9HENW42TI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ImageIO-DS25XRANC58NGENLOWJK11SNS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreText-AUAC9PS1I2VTTO0RWMV015M82.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreAudioTypes-914FWRH49NXGP6006F4WD6UVQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/os-16LSDZMGNI78HD3Y9UC49X1QP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreText-BXFBJ01F55GJ9ZBV2TZS43IDP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreAudio-4S3R4KM9QF4TGF77NXTJ6VXVO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/ImageIO-4BR9RMZJY1Y9KZGD95AECUHN2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Security-AN1IFWVGT35SRVW9FDONTZQ1D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/dnssd-1Q0X11MZBZPX25C9BQPAQVACZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Foundation-CWL9CBM5A83O0ZZ9XOSP82T8S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Foundation-BN3H6UTBK5DCPA9NN5PESVDCN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Symbols-3VSJN701RI8JCX4XRYJ5MN59T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/OSLog-A2S6G044HHDAXH2BV1VK48UJM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_LocationEssentials-2OJNF99OJ0ZMCPY9KLJLQIN7R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/OSLog-4N9W1V4RQ2JAZI173RZS3H4DH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/DataDetection-6SD00LVF4LOKA3R3NO202BY7B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/_LocationEssentials-INJ6598QDGNLQ6PZFB3GO8EX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/IOSurface-D42DH6LOJLP6TU93NILGP5YHR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-R8V7EFH8A0PYG0EV1G94TRKG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UserNotifications-EMYUCZ5S4KUNWG5QWEHZ8OOIY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-7AMIZOVQLHETWIYADK4LQJM0D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Symbols-7WM57FGV7826YA4WCA2PVWQ4O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreLocation-5Q1C2H0BP2E908IIEDMO4FHG5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/FileProvider-B7S1B082X197ELTQX5UO0PA9F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Network-5IKNRCEXHX4XEQ5N6WELMIOA5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreMIDI-5D7JJG1JV2V8QD1XYQSMMMME8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Accessibility-3IL1ZCKJFK3L6FBZKB9BJZ7A4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/DataDetection-1SCX6TZM7XJLYMCZVYP6TY7P7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/IOSurface-84B1B1ZRSBCFX6HCQW1CSG9KX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVRouting-CFHXZW88UP5P14X3Z0Z3PYQ58.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Metal-7BGETS3STLXP3CBKN6V7YMYAC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AudioToolbox-EP8VNWSQZZHVKMMVM2X43KHAU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreTransferable-7MG73NZ9YI9OC53DW8SUADD8H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UIUtilities-42243HULA2GSD01O5NUDS34CA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Metal-4GR9ZA1UFG0BZYDGWJ06XH6IP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreMIDI-87LKGNJVYCBHR6IJX42WU00A0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/OpenGLES-DUE6BLK9DRDR7TNXGV8Y9E6PN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreData-D808XOKCJ7M11RI9MGYKTFBPW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AudioToolbox-8RF6I5WYGT4C58UPU1MKT7NYV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/FileProvider-C78278KVCAI1NISJ4K5M1PUSR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreLocation-CVGWBL4CMFG0L3TJXV6AM2C95.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreData-817JAXOZ09IKT1OBO9QQANYL0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Accessibility-EDQ2PMC7S3392OQX4HKZHZJ8B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UserNotifications-44MS3U0X8TL18K0WQHTG5HPT3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreVideo-C4PQWH5SQUJOA2YQGNBMO1VS6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Network-1HO4P1GN4VSOU34AG4CKDSPOW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/OpenGLES-66M9FHXFKQLIQ12MD0FX4QHZH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UIUtilities-ATCFIESRXLVA5FUCV1H61UOMV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreImage-GKBASZ8U9RDBCL2YFISYMFFW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Accelerate-8LTPDU48AKF256NJ5GDVJXZXA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreVideo-ESEQ1M1F6AB1OXP9E6SO9TKGP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/QuartzCore-DJH6MYERT195T911SU7P69WA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreImage-SUC6XHQ5FXGNWNZZ79U2VD5S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/QuartzCore-CPDO07LIV8XW2LXMSCNUZJNDG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UIKit-E9EQXHIWFHB54S5HXTJMCZD26.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreML-F0ZV4HBPSNFM61WIYVZ9DJFRL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftUICore-9Y4GOSADNVN1X40QG60CWNNG4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/UIKit-53MLEAB0J020UP831RYHDNLG3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreMedia-4X4W1XBX38WU9N3P2T84GI7KO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Accelerate-1TEP3J39NZCWPM93ZU6SECFTH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVFAudio-9BV46BVRL7LO96B34GIPC00O9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftUI-U7CQN06EMAWWYXCYMD8FQYGQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/MediaToolbox-3GXZNY8NJ9G1T471WT1QM4YRU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVRouting-EICADPJIB1WTRNWUOTZH9OEHV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftUI-6NJZH2XQBULK0ETUAI9XY754S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVFoundation-BG9ZYJJ7L59N3NMQW0F08PJK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreMedia-CJD13X8GEOD96BRTJU9M9IK7N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreML-BJ3KHU75459JLITZEQWEGUSGY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/MediaToolbox-3BWBD4GTVKQQPGLQ2KGVIOJYE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVFAudio-AWWX8578M4QXZ3BVOZUK5ZI7F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Vision-AXURV2YP1SBT1GKHQZULDCJ4O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Vision-F1GMPXN8KSWWNQ5X0DY8VB0FK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/CoreTransferable-3AD629JWZTCMS6VH7E15JPZ9D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/AVFoundation-87G0T18F5Y6WOVD46YT8RH9VA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Photos-3XQAU021XS561XHVH63WON76.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/SwiftUICore-2Y5GY4CIIORTV7MBUEADFV31X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/PhotosUI-6JT4DS6UAF1UZOB9FU97MZCQ8.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Moodroll (in target 'Moodroll' from project 'Moodroll')
+EmitSwiftModule normal x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 Compiling\ Components.swift,\ MatchesView.swift,\ PostView.swift,\ Theme.swift,\ MoodrollApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Components.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/MatchesView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/PostView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Theme.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/MoodrollApp.swift /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Components.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/MatchesView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/PostView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Theme.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/MoodrollApp.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 Compiling\ LookTransfer.swift,\ MoodBoard.swift,\ AddInspirationView.swift,\ AppIconArt.swift,\ BoardsView.swift,\ BoardView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/LookTransfer.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/MoodBoard.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AddInspirationView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AppIconArt.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardsView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/LookTransfer.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/MoodBoard.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AddInspirationView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AppIconArt.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardsView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Photos-F3WDDQH6E17EDXZBN5GBXQWFW.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Moodroll (in target 'Moodroll' from project 'Moodroll')
+
+SwiftDriver\ Compilation\ Requirements Moodroll normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/PhotosUI-9UX6NDK52OOKKKN7VEE7VQTI.pcm
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftdoc (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftdoc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.abi.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.abi.json /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftsourceinfo (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftsourceinfo /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Moodroll (in target 'Moodroll' from project 'Moodroll')
+
+EmitSwiftModule normal arm64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 Compiling\ Aesthetic.swift,\ AppModel.swift,\ CameraRoll.swift,\ ColorMath.swift,\ ImageSignature.swift,\ InspirationImport.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/Aesthetic.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/AppModel.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/CameraRoll.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ColorMath.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ImageSignature.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/Aesthetic.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/AppModel.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/CameraRoll.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ColorMath.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ImageSignature.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Moodroll (in target 'Moodroll' from project 'Moodroll')
+
+SwiftDriver\ Compilation\ Requirements Moodroll normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Components.swift, MatchesView.swift, PostView.swift, Theme.swift, MoodrollApp.swift, GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+
+SwiftCompile normal arm64 Compiling\ Components.swift,\ MatchesView.swift,\ PostView.swift,\ Theme.swift,\ MoodrollApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Components.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/MatchesView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/PostView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Theme.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/MoodrollApp.swift /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Components.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/MatchesView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/PostView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/Theme.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/MoodrollApp.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/Moodroll-Swift.h /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-Swift.h /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-Swift.h (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-Swift.h -arch x86_64 /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-Swift.h -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/Moodroll-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling LookTransfer.swift, MoodBoard.swift, AddInspirationView.swift, AppIconArt.swift, BoardsView.swift, BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftdoc (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftdoc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.abi.json (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.abi.json /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftsourceinfo (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftsourceinfo /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal x86_64 Compiling\ Aesthetic.swift,\ AppModel.swift,\ CameraRoll.swift,\ ColorMath.swift,\ ImageSignature.swift,\ InspirationImport.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/Aesthetic.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/AppModel.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/CameraRoll.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ColorMath.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ImageSignature.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/Aesthetic.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/AppModel.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/CameraRoll.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ColorMath.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/ImageSignature.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling Aesthetic.swift, AppModel.swift, CameraRoll.swift, ColorMath.swift, ImageSignature.swift, InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+
+SwiftCompile normal arm64 Compiling\ LookTransfer.swift,\ MoodBoard.swift,\ AddInspirationView.swift,\ AppIconArt.swift,\ BoardsView.swift,\ BoardView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/LookTransfer.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/MoodBoard.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AddInspirationView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AppIconArt.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardsView.swift /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/LookTransfer.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Model/MoodBoard.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AddInspirationView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/AppIconArt.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardsView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Moodroll/Moodroll/Moodroll/Views/BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling Components.swift, MatchesView.swift, PostView.swift, Theme.swift, MoodrollApp.swift, GeneratedAssetSymbols.swift (in target 'Moodroll' from project 'Moodroll')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Aesthetic.swift, AppModel.swift, CameraRoll.swift, ColorMath.swift, ImageSignature.swift, InspirationImport.swift (in target 'Moodroll' from project 'Moodroll')
+
+SwiftDriver\ Compilation Moodroll normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll.debug.dylib normal x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.LinkFileList -install_name @rpath/Moodroll.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.swiftmodule @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-x86_64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    construct-stub-executor-link-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Moodroll' from project 'Moodroll')
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll normal x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll.debug.dylib -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll
+
+SwiftDriverJobDiscovery normal arm64 Compiling LookTransfer.swift, MoodBoard.swift, AddInspirationView.swift, AppIconArt.swift, BoardsView.swift, BoardView.swift (in target 'Moodroll' from project 'Moodroll')
+
+SwiftDriver\ Compilation Moodroll normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Moodroll -Onone -enforce-exclusivity\=checked @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-generated-files.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-own-target-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-project-headers.hmap -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-Swift.h -working-directory /Users/runner/work/Moodroll/Moodroll -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll.debug.dylib normal arm64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.LinkFileList -install_name @rpath/Moodroll.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.swiftmodule @/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-arm64.txt (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    construct-stub-executor-link-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Moodroll' from project 'Moodroll')
+
+CreateUniversalBinary /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll.debug.dylib normal arm64\ x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll.debug.dylib /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll.debug.dylib -output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll.debug.dylib
+
+Ld /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll normal arm64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll.debug.dylib -o /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll
+
+CreateUniversalBinary /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll normal arm64\ x86_64 (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Binary/Moodroll /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Binary/Moodroll -output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll
+
+ExtractAppIntentsMetadata (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.gZlXEZ/Metal.xctoolchain --module-name Moodroll --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.jasonmiller.Moodroll --output /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app --target-triple arm64-apple-ios18.0-simulator --target-triple x86_64-apple-ios18.0-simulator --binary-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll --dependency-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll_dependency_info.dat --dependency-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll_dependency_info.dat --stringsdata-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftFileList --source-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftFileList --metadata-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/arm64/Moodroll.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Objects-normal/x86_64/Moodroll.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-01 02:29:15.085 appintentsmetadataprocessor[3059:12357] Starting appintentsmetadataprocessor export
+2026-12-01 02:29:15.088 appintentsmetadataprocessor[3059:12357] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Moodroll.debug.dylib --scan-folder /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Frameworks --scan-folder /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/PlugIns --scan-folder /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/SystemExtensions --scan-folder /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.gZlXEZ/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Info.plist --temp-dir-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/ssu --bundle-id com.jasonmiller.Moodroll --product-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app --extracted-metadata-path /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app/Metadata.appintents --metadata-file-list /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Intermediates.noindex/Moodroll.build/Debug-iphonesimulator/Moodroll.build/Moodroll.DependencyMetadataFileList --archive-ssu-assets
+2026-12-01 02:29:15.108 appintentsnltrainingprocessor[3060:12358] Parsing options for appintentsnltrainingprocessor
+2026-12-01 02:29:15.108 appintentsnltrainingprocessor[3060:12358] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-RegisterExecutionPolicyException /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app
+
+Validate /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    builtin-validationUtility /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app (in target 'Moodroll' from project 'Moodroll')
+    cd /Users/runner/work/Moodroll/Moodroll
+    /usr/bin/touch -c /Users/runner/work/Moodroll/Moodroll/build/DerivedData/Build/Products/Debug-iphonesimulator/Moodroll.app
+
+** BUILD SUCCEEDED **
+

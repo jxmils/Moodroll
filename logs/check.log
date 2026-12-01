@@ -1,0 +1,14 @@
+== App type-check (iOS 18 SDK)
+== Project files
+Moodroll.xcodeproj/project.pbxproj: OK
+Moodroll/Info.plist: OK
+ok
+== Self-test
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+85 checks passed, 0 failed
+SELFTEST PASSED
+== Screens (Mac Catalyst render)
+matches: 42, suggested: roll-17 75%, roll-15 75%, roll-14 69%, roll-9 68%, roll-13 66%, roll-1 66%
+board words: Warm, Natural colour, Airy, Faded
+top 10: roll-17 75%, roll-15 75%, roll-14 69%, roll-9 68%, roll-13 66%, roll-1 66%, roll-11 65%, roll-10 65%, roll-3 64%, roll-12 64%
+CHECKS PASSED

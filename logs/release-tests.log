@@ -1,0 +1,15 @@
+test_next_build (test_release.Numbers.test_next_build) ... ok
+test_accepts_app_store_profile (test_release.ProfileValidation.test_accepts_app_store_profile) ... ok
+test_rejects_other_team_app_expired_and_development (test_release.ProfileValidation.test_rejects_other_team_app_expired_and_development) ... ok
+test_missing_secrets_are_named (test_release.Secrets.test_missing_secrets_are_named) ... ok
+test_certificate_matched_by_content (test_release.Selection.test_certificate_matched_by_content) ... ok
+test_exact_bundle_ignores_prefix_matches (test_release.Selection.test_exact_bundle_ignores_prefix_matches) ... ok
+test_profile_reuse_rules (test_release.Selection.test_profile_reuse_rules) ... ok
+test_der_to_jose_pads_and_strips (test_release.Signatures.test_der_to_jose_pads_and_strips) ... ok
+test_real_openssl_signature_converts (test_release.Signatures.test_real_openssl_signature_converts) ... ok
+test_rejects_garbage (test_release.Signatures.test_rejects_garbage) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK
